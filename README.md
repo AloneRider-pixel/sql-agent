@@ -44,7 +44,8 @@ uvicorn app.main:app --reload
 
 ```bash
 python demo.py    # spins up Postgres, loads a demo schema, asks 3 questions
-pytest tests -q   # 16 tests: guard unit tests + end-to-end on live Postgres + API
+pytest tests -q   # 14 test functions, two of them parametrized across 7 and 8 cases:
+                  # guard unit tests, end-to-end on live Postgres, and the API
 ```
 
 Verified locally: guard rejects DROP/DELETE/UPDATE/INSERT/multi-statement/pg_sleep;
